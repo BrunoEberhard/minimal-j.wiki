@@ -16,7 +16,7 @@ The green block is the main navigation. And in the blue block the actual data is
 
 == Navigation
 
-image::navigation.png[]
+image::user_guide/navigation.png[]
 
 The main navigation is a list of actions. In the browser actions are presented as links in blue color.
 If there are many actions the application can group them.
