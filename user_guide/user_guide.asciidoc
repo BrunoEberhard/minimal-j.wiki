@@ -6,6 +6,7 @@ On a mobile device the application will look different.
 
 == The main blocks
 
+image::application_blocks.png[a]
 image::application_blocks.png[]
 
 There can be different styles of frontends in Minimal-J. But the three main blocks can always be identified. In the image above the
