@@ -1,5 +1,3 @@
-= User guide
-
 This guide should show you how to use a Minimal-J application in a desktop browser. It's also a good start point to see what can be done with Minimal-J (and what cannot be done).
 
 On a mobile device the application will look different.
